@@ -47,8 +47,6 @@
 | --- | --- | --- |
 | `flutter_lints` | `^4.0.0` | 官方 lint 规则集（`dev_dependencies`） |
 
-> 注意：`pubspec.yaml` 中声明了 `http` 依赖，但网络歌词模块 `lib/logic/auto_lyrics.dart` 实际使用的是 `dart:io` 的 `HttpClient`，而非 `http` 包。经全量检索，`mobile/lib` 下没有任何 `package:http` 的 import，即该依赖当前未被使用，属声明后未引用的预留依赖。
-
 ---
 
 ## 二、应用启动流程（`lib/main.dart`）
