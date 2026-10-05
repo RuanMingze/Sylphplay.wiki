@@ -77,17 +77,17 @@ Sylphplay **不是**一个音乐播放器，而是一个同时面向音频、视
 | 桌面版 | Electron 33 + 原生前端 | Windows / macOS / Linux（x64） | 仓库根目录 |
 | 手机版 | Flutter（Dart） | Android / iOS | `mobile/` |
 
-**当前版本：v1.0.0**（`package.json` 与 `mobile/pubspec.yaml` 均为 `1.0.0`）。
+**当前版本：v1.0.2**（`package.json` 与 `mobile/pubspec.yaml` 均为 `1.0.2`）。
 
-### v1.0.0 发布产物
+### v1.0.2 发布产物
 
 | 平台 | 产物文件名 |
 | --- | --- |
-| Windows | `Sylphplay-1.0.0-Windows-x64-Setup.exe` |
-| macOS | `Sylphplay-1.0.0-macOS-x64-Setup.dmg` |
-| Linux | `Sylphplay-1.0.0-Linux-x64-Setup.deb` |
-| Android | `Sylphplay-1.0.0-Android.apk` |
-| iOS | `Sylphplay-1.0.0-iOS.ipa`（未签名） |
+| Windows | `Sylphplay-1.0.2-Windows-x64-Setup.exe` |
+| macOS | `Sylphplay-1.0.2-macOS-x64-Setup.dmg` |
+| Linux | `Sylphplay-1.0.2-Linux-x64-Setup.deb` |
+| Android | `Sylphplay-1.0.2-Android.apk` |
+| iOS | `Sylphplay-1.0.2-iOS.ipa`（未签名） |
 
 > 各平台产物由 GitHub Actions 在打 `v*` 标签时自动构建并作为 artifact 上传；Release 页面的安装包由维护者手动发布。详见 [Building](Building)。
 
