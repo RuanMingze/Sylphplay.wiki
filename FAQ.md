@@ -146,7 +146,7 @@ Sylphplay 是定位明确的本地播放器（音频 + 视频 + 图片），不�
 
 ### 在哪里下载安装包？
 
-在 Releases 页面：<https://github.com/RuanMingze/Sylphplay/releases>。当前版本为 **v1.0.0**，产物命名见 [Building](Building)。
+在 Releases 页面：<https://github.com/RuanMingze/Sylphplay/releases>。当前版本为 **v1.0.2**，产物命名见 [Building](Building)。
 
 ---
 
