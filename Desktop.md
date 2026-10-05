@@ -9,7 +9,7 @@ Sylphplay 桌面版基于 Electron 构建，采用"主进程 + 多渲染窗口 +
 | 项目 | 值 | 说明 |
 | --- | --- | --- |
 | 应用名 / 产品名 | `sylphplay` / `Sylphplay` | `package.json` 的 `name` / `productName` |
-| 版本 | `1.0.0` | `version` |
+| 版本 | `1.0.2` | `version` |
 | 主入口 | `main.js` | `main` 字段 |
 | 运行时 | Electron `^33.2.0` | `devDependencies.electron` |
 | 打包工具 | electron-builder `^25.1.8` | `devDependencies.electron-builder` |
